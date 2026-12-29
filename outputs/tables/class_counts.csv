@@ -1,0 +1,28 @@
+split,class_id,class_zh,class_en,count
+train,0,脂肪组织,adipose,9366
+train,1,背景,background,9509
+train,2,碎片,debris,10360
+train,3,淋巴细胞,lymphocytes,10401
+train,4,黏液,mucus,8006
+train,5,平滑肌,smooth muscle,12182
+train,6,正常结肠黏膜,normal colon mucosa,7886
+train,7,癌相关基质,cancer-associated stroma,9401
+train,8,结直肠腺癌上皮,colorectal adenocarcinoma epithelium,12885
+val,0,脂肪组织,adipose,1041
+val,1,背景,background,1057
+val,2,碎片,debris,1152
+val,3,淋巴细胞,lymphocytes,1156
+val,4,黏液,mucus,890
+val,5,平滑肌,smooth muscle,1354
+val,6,正常结肠黏膜,normal colon mucosa,877
+val,7,癌相关基质,cancer-associated stroma,1045
+val,8,结直肠腺癌上皮,colorectal adenocarcinoma epithelium,1432
+test,0,脂肪组织,adipose,1338
+test,1,背景,background,847
+test,2,碎片,debris,339
+test,3,淋巴细胞,lymphocytes,634
+test,4,黏液,mucus,1035
+test,5,平滑肌,smooth muscle,592
+test,6,正常结肠黏膜,normal colon mucosa,741
+test,7,癌相关基质,cancer-associated stroma,421
+test,8,结直肠腺癌上皮,colorectal adenocarcinoma epithelium,1233

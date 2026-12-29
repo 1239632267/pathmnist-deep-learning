@@ -1,0 +1,25 @@
+{
+  "run_name": "transformer_t5_scratch",
+  "scene": "T5-control",
+  "model": "vit",
+  "dataset": "pathmnist",
+  "size": 28,
+  "seed": 2412805,
+  "label_fraction": 0.1,
+  "augment": true,
+  "batch_size": 128,
+  "epochs": 15,
+  "lr": 0.0005,
+  "weight_decay": 0.05,
+  "scheduler": "cosine",
+  "init_encoder": null,
+  "model_cfg": {
+    "patch_size": 4,
+    "dim": 96,
+    "depth": 2,
+    "nhead": 4,
+    "mlp_ratio": 2.0,
+    "dropout": 0.1
+  },
+  "checkpoint": "transformer_t5_scratch_best.pt"
+}

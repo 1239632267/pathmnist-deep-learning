@@ -1,0 +1,3 @@
+target_error,threshold,val_coverage,val_retained_error,test_coverage,test_retained_error,test_rejection_rate,test_n_retained,test_n_rejected,full_test_accuracy
+0.05,0.780505,0.4522,0.05,0.445,0.1227,0.555,3195,3985,0.6734
+0.1,0.649619,0.5911,0.0999,0.6053,0.1795,0.3947,4346,2834,0.6734

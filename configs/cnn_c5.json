@@ -1,0 +1,17 @@
+{
+  "run_name": "cnn_c5",
+  "scene": "C5",
+  "model": "cnn",
+  "dataset": "pathmnist",
+  "size": 28,
+  "seed": 2412805,
+  "label_fraction": 1.0,
+  "augment": true,
+  "batch_size": 128,
+  "epochs": 20,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "scheduler": "cosine",
+  "model_cfg": {},
+  "checkpoint": "cnn_c5_best.pt"
+}

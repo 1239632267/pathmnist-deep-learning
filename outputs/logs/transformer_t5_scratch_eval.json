@@ -1,0 +1,439 @@
+{
+  "val": {
+    "split": "val",
+    "n_samples": 10004,
+    "metrics": {
+      "accuracy": 0.8485605757696921,
+      "macro_f1": 0.8473675164967127,
+      "macro_roc_auc_ovr": 0.9855143555992755
+    },
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_zh": "脂肪组织",
+        "class_en": "adipose",
+        "precision": 0.9360730593607306,
+        "recall": 0.9846301633045149,
+        "f1": 0.9597378277153558,
+        "support": 1041
+      },
+      {
+        "class_id": 1,
+        "class_zh": "背景",
+        "class_en": "background",
+        "precision": 0.9823008849557522,
+        "recall": 0.945127719962157,
+        "f1": 0.9633558341369335,
+        "support": 1057
+      },
+      {
+        "class_id": 2,
+        "class_zh": "碎片",
+        "class_en": "debris",
+        "precision": 0.8256880733944955,
+        "recall": 0.703125,
+        "f1": 0.759493670886076,
+        "support": 1152
+      },
+      {
+        "class_id": 3,
+        "class_zh": "淋巴细胞",
+        "class_en": "lymphocytes",
+        "precision": 0.9066985645933014,
+        "recall": 0.9835640138408305,
+        "f1": 0.9435684647302904,
+        "support": 1156
+      },
+      {
+        "class_id": 4,
+        "class_zh": "黏液",
+        "class_en": "mucus",
+        "precision": 0.8578313253012049,
+        "recall": 0.8,
+        "f1": 0.827906976744186,
+        "support": 890
+      },
+      {
+        "class_id": 5,
+        "class_zh": "平滑肌",
+        "class_en": "smooth muscle",
+        "precision": 0.7925778661365143,
+        "recall": 0.8833087149187593,
+        "f1": 0.8354872511351729,
+        "support": 1354
+      },
+      {
+        "class_id": 6,
+        "class_zh": "正常结肠黏膜",
+        "class_en": "normal colon mucosa",
+        "precision": 0.7407024793388429,
+        "recall": 0.8175598631698974,
+        "f1": 0.7772357723577236,
+        "support": 877
+      },
+      {
+        "class_id": 7,
+        "class_zh": "癌相关基质",
+        "class_en": "cancer-associated stroma",
+        "precision": 0.6848847139197267,
+        "recall": 0.7674641148325358,
+        "f1": 0.723826714801444,
+        "support": 1045
+      },
+      {
+        "class_id": 8,
+        "class_zh": "结直肠腺癌上皮",
+        "class_en": "colorectal adenocarcinoma epithelium",
+        "precision": 0.9253604749787956,
+        "recall": 0.7618715083798883,
+        "f1": 0.8356951359632325,
+        "support": 1432
+      }
+    ],
+    "confusion_matrix": [
+      [
+        1025,
+        2,
+        0,
+        0,
+        10,
+        2,
+        1,
+        1,
+        0
+      ],
+      [
+        30,
+        999,
+        6,
+        1,
+        16,
+        0,
+        0,
+        4,
+        1
+      ],
+      [
+        6,
+        7,
+        810,
+        12,
+        1,
+        139,
+        11,
+        138,
+        28
+      ],
+      [
+        2,
+        0,
+        1,
+        1137,
+        0,
+        1,
+        4,
+        8,
+        3
+      ],
+      [
+        12,
+        5,
+        13,
+        0,
+        712,
+        3,
+        107,
+        33,
+        5
+      ],
+      [
+        11,
+        4,
+        27,
+        1,
+        10,
+        1196,
+        2,
+        101,
+        2
+      ],
+      [
+        7,
+        0,
+        17,
+        30,
+        61,
+        3,
+        717,
+        11,
+        31
+      ],
+      [
+        0,
+        0,
+        58,
+        0,
+        5,
+        157,
+        5,
+        802,
+        18
+      ],
+      [
+        2,
+        0,
+        49,
+        73,
+        15,
+        8,
+        121,
+        73,
+        1091
+      ]
+    ],
+    "mean_confidence": 0.8573155403137207,
+    "predictions_npz": "outputs\\predictions\\transformer_t5_scratch_val.npz",
+    "predictions_csv": "outputs\\predictions\\transformer_t5_scratch_val_predictions.csv"
+  },
+  "test": {
+    "split": "test",
+    "n_samples": 7180,
+    "metrics": {
+      "accuracy": 0.7935933147632313,
+      "macro_f1": 0.7267702567512878,
+      "macro_roc_auc_ovr": 0.9698240253069118
+    },
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_zh": "脂肪组织",
+        "class_en": "adipose",
+        "precision": 0.901685393258427,
+        "recall": 0.9596412556053812,
+        "f1": 0.9297610427226647,
+        "support": 1338
+      },
+      {
+        "class_id": 1,
+        "class_zh": "背景",
+        "class_en": "background",
+        "precision": 0.8759048603929679,
+        "recall": 1.0,
+        "f1": 0.9338478500551268,
+        "support": 847
+      },
+      {
+        "class_id": 2,
+        "class_zh": "碎片",
+        "class_en": "debris",
+        "precision": 0.20754716981132076,
+        "recall": 0.25958702064896755,
+        "f1": 0.2306684141546527,
+        "support": 339
+      },
+      {
+        "class_id": 3,
+        "class_zh": "淋巴细胞",
+        "class_en": "lymphocytes",
+        "precision": 0.8188512518409425,
+        "recall": 0.8769716088328076,
+        "f1": 0.8469154607768469,
+        "support": 634
+      },
+      {
+        "class_id": 4,
+        "class_zh": "黏液",
+        "class_en": "mucus",
+        "precision": 0.9709794437726723,
+        "recall": 0.7758454106280194,
+        "f1": 0.8625134264232008,
+        "support": 1035
+      },
+      {
+        "class_id": 5,
+        "class_zh": "平滑肌",
+        "class_en": "smooth muscle",
+        "precision": 0.5856573705179283,
+        "recall": 0.7449324324324325,
+        "f1": 0.6557620817843867,
+        "support": 592
+      },
+      {
+        "class_id": 6,
+        "class_zh": "正常结肠黏膜",
+        "class_en": "normal colon mucosa",
+        "precision": 0.6957575757575758,
+        "recall": 0.7746288798920378,
+        "f1": 0.7330779054916986,
+        "support": 741
+      },
+      {
+        "class_id": 7,
+        "class_zh": "癌相关基质",
+        "class_en": "cancer-associated stroma",
+        "precision": 0.5950155763239875,
+        "recall": 0.45368171021377673,
+        "f1": 0.5148247978436657,
+        "support": 421
+      },
+      {
+        "class_id": 8,
+        "class_zh": "结直肠腺癌上皮",
+        "class_en": "colorectal adenocarcinoma epithelium",
+        "precision": 0.9520833333333333,
+        "recall": 0.7412814274128142,
+        "f1": 0.833561331509348,
+        "support": 1233
+      }
+    ],
+    "confusion_matrix": [
+      [
+        1284,
+        20,
+        8,
+        0,
+        4,
+        21,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        847,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        0,
+        88,
+        1,
+        0,
+        190,
+        0,
+        52,
+        0
+      ],
+      [
+        0,
+        0,
+        47,
+        556,
+        1,
+        1,
+        22,
+        0,
+        7
+      ],
+      [
+        56,
+        98,
+        2,
+        4,
+        803,
+        4,
+        37,
+        19,
+        12
+      ],
+      [
+        37,
+        0,
+        47,
+        25,
+        0,
+        441,
+        0,
+        39,
+        3
+      ],
+      [
+        36,
+        0,
+        53,
+        35,
+        14,
+        3,
+        574,
+        12,
+        14
+      ],
+      [
+        0,
+        0,
+        108,
+        8,
+        1,
+        91,
+        12,
+        191,
+        10
+      ],
+      [
+        3,
+        2,
+        71,
+        50,
+        4,
+        2,
+        179,
+        8,
+        914
+      ]
+    ],
+    "mean_confidence": 0.835233747959137,
+    "predictions_npz": "outputs\\predictions\\transformer_t5_scratch_test.npz",
+    "predictions_csv": "outputs\\predictions\\transformer_t5_scratch_test_predictions.csv"
+  },
+  "run_name": "transformer_t5_scratch",
+  "model": "vit",
+  "scene": "T5-control",
+  "config": {
+    "run_name": "transformer_t5_scratch",
+    "scene": "T5-control",
+    "model": "vit",
+    "dataset": "pathmnist",
+    "size": 28,
+    "seed": 2412805,
+    "label_fraction": 0.1,
+    "augment": true,
+    "batch_size": 128,
+    "epochs": 15,
+    "lr": 0.0005,
+    "weight_decay": 0.05,
+    "scheduler": "cosine",
+    "init_encoder": null,
+    "model_cfg": {
+      "patch_size": 4,
+      "dim": 96,
+      "depth": 2,
+      "nhead": 4,
+      "mlp_ratio": 2.0,
+      "dropout": 0.1
+    },
+    "checkpoint": "transformer_t5_scratch_best.pt"
+  },
+  "config_path": "configs\\transformer_t5_scratch.json",
+  "checkpoint": "checkpoints\\transformer_t5_scratch_best.pt",
+  "checkpoint_epoch": 14,
+  "label_fraction": 0.1,
+  "n_train": 9000,
+  "params": 160233,
+  "git_commit": "7308d0fcbd6bb8dd7054bba112777e922d0c412b",
+  "env": {
+    "python": "3.12.14",
+    "numpy": "2.5.5",
+    "torch": "2.5.1+cu124",
+    "cuda_available": true,
+    "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "git_commit": "7308d0fcbd6bb8dd7054bba112777e922d0c412b",
+    "time": "2026-12-18 13:05:34"
+  },
+  "eval_time": "2026-12-18 13:05:34"
+}

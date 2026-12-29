@@ -1,0 +1,26 @@
+{
+  "run_name": "t5_ssl",
+  "scene": "T5-pretrain",
+  "model": "mae",
+  "dataset": "pathmnist",
+  "size": 28,
+  "seed": 2412805,
+  "augment": true,
+  "batch_size": 256,
+  "epochs": 20,
+  "lr": 0.00015,
+  "weight_decay": 0.05,
+  "scheduler": "cosine",
+  "model_cfg": {
+    "patch_size": 4,
+    "enc_dim": 96,
+    "enc_depth": 2,
+    "nhead": 4,
+    "dec_dim": 64,
+    "dec_depth": 1,
+    "mlp_ratio": 2.0,
+    "mask_ratio": 0.5,
+    "dropout": 0.1
+  },
+  "checkpoint": "t5_ssl_encoder.pt"
+}

@@ -1,0 +1,87 @@
+{
+  "run_name": "mlp_m5",
+  "selection_rule": "在验证集上按置信度(最大 softmax 概率)降序排序，取保留样本错误率 <= 目标值时的最大覆盖(即最多保留)所对应的置信度阈值；验证集固定后再用于测试集。",
+  "full_test_metrics": {
+    "accuracy": 0.6733983286908078,
+    "macro_f1": 0.6150171804545431,
+    "macro_roc_auc_ovr": 0.9361998542088487
+  },
+  "thresholds": {
+    "target_5pct": {
+      "target_retained_error": 0.05,
+      "threshold_selected_on_val": 0.7805048227310181,
+      "val_selected_k": 4524,
+      "val": {
+        "threshold": 0.7805048227310181,
+        "n_retained": 4524,
+        "n_rejected": 5480,
+        "coverage": 0.45221911235505796,
+        "retained_error_rate": 0.04995579133510168,
+        "retained_accuracy": 0.9500442086648984,
+        "rejection_rate": 0.547780887644942,
+        "full_accuracy": 0.7431027588964414
+      },
+      "test": {
+        "threshold": 0.7805048227310181,
+        "n_retained": 3195,
+        "n_rejected": 3985,
+        "coverage": 0.4449860724233983,
+        "retained_error_rate": 0.12269170579029734,
+        "retained_accuracy": 0.8773082942097027,
+        "rejection_rate": 0.5550139275766016,
+        "full_accuracy": 0.6733983286908078
+      }
+    },
+    "target_10pct": {
+      "target_retained_error": 0.1,
+      "threshold_selected_on_val": 0.6496188044548035,
+      "val_selected_k": 5913,
+      "val": {
+        "threshold": 0.6496188044548035,
+        "n_retained": 5913,
+        "n_rejected": 4091,
+        "coverage": 0.5910635745701719,
+        "retained_error_rate": 0.09994926433282597,
+        "retained_accuracy": 0.9000507356671741,
+        "rejection_rate": 0.40893642542982805,
+        "full_accuracy": 0.7431027588964414
+      },
+      "test": {
+        "threshold": 0.6496188044548035,
+        "n_retained": 4346,
+        "n_rejected": 2834,
+        "coverage": 0.6052924791086352,
+        "retained_error_rate": 0.17947537965945698,
+        "retained_accuracy": 0.820524620340543,
+        "rejection_rate": 0.3947075208913649,
+        "full_accuracy": 0.6733983286908078
+      }
+    }
+  },
+  "primary": {
+    "target_retained_error": 0.05,
+    "threshold_selected_on_val": 0.7805048227310181,
+    "val_selected_k": 4524,
+    "val": {
+      "threshold": 0.7805048227310181,
+      "n_retained": 4524,
+      "n_rejected": 5480,
+      "coverage": 0.45221911235505796,
+      "retained_error_rate": 0.04995579133510168,
+      "retained_accuracy": 0.9500442086648984,
+      "rejection_rate": 0.547780887644942,
+      "full_accuracy": 0.7431027588964414
+    },
+    "test": {
+      "threshold": 0.7805048227310181,
+      "n_retained": 3195,
+      "n_rejected": 3985,
+      "coverage": 0.4449860724233983,
+      "retained_error_rate": 0.12269170579029734,
+      "retained_accuracy": 0.8773082942097027,
+      "rejection_rate": 0.5550139275766016,
+      "full_accuracy": 0.6733983286908078
+    }
+  },
+  "sample_indices": "predictions/mlp_m5_test.npz 中 sample_index 为官方 test split 的 0..7179 顺序"
+}

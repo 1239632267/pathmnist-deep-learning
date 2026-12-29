@@ -1,0 +1,5 @@
+run_name,模型,场景编号,输入条件,训练数据,额外预训练,Accuracy,macro-F1,macro ROC-AUC (OvR),参数量,训练耗时(s),最佳epoch,训练/验证样本数,验证集Accuracy,验证集macro-F1,验证集macro-AUC,seed,git_commit,checkpoint
+mlp_m5,MLP,M5,28×28×3 RGB，图像级归一化,"完整训练集 (89,996)",无,0.6734,0.615,0.9362,1370121,37.94,15,89996/10004,0.7431,0.7394,0.9642,2412805,4f5deaf4ca53d51c3e5805e096b75979f21e3e14,mlp_m5_best.pt
+cnn_c5,CNN,C5,28×28×3 RGB，图像级归一化,"完整训练集 (89,996)",无,0.8521,0.8259,0.9818,141225,116.2,19,89996/10004,0.9844,0.9845,0.9997,2412805,4f5deaf4ca53d51c3e5805e096b75979f21e3e14,cnn_c5_best.pt
+transformer_t5,Transformer/ViT,T5,28×28×3 RGB，图像级归一化,"10% 训练集 (9,000)",有：MAE 掩码块重建 20 epoch,0.7968,0.7542,0.9736,160233,12.17,12,9000/10004,0.8484,0.8496,0.9851,2412805,4f5deaf4ca53d51c3e5805e096b75979f21e3e14,transformer_t5_best.pt
+transformer_t5_scratch,Transformer/ViT,T5 对照,28×28×3 RGB，图像级归一化,"10% 训练集 (9,000)",无（同子集从零训练）,0.7936,0.7268,0.9698,160233,12.07,14,9000/10004,0.8486,0.8474,0.9855,2412805,4f5deaf4ca53d51c3e5805e096b75979f21e3e14,transformer_t5_scratch_best.pt

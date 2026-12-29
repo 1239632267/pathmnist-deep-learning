@@ -1,0 +1,324 @@
+{
+  "run_name": "cnn_c5",
+  "gradcam_examples": {
+    "sample_indices": [
+      870,
+      2716,
+      5239
+    ],
+    "true": [
+      6,
+      0,
+      7
+    ],
+    "pred": [
+      6,
+      0,
+      5
+    ],
+    "conf": [
+      1.0,
+      0.3306831121444702,
+      0.999987006187439
+    ],
+    "target_layer": "features[14] (last Conv2d 64->128, output 128x7x7)",
+    "method": "Grad-CAM: 通道梯度平均权重 × 前向激活，ReLU，min-max 归一化，双线性上采样到 28×28",
+    "note": "深色区域为模型对预测类别的关注区域；热力图不能证明模型定位到了真实病灶/结构。"
+  },
+  "occlusion": {
+    "regions": {
+      "center_8x8": "rows 10..17, cols 10..17",
+      "border_4px": "outer 4 px frame"
+    },
+    "equal_area_controls": {
+      "corners_4x4x4": "four 4x4 corner blocks, 64 pixels total",
+      "corners_8x8x4": "four 8x8 corner blocks, 256 pixels total"
+    },
+    "fill_value": "normalized dataset mean (0.0)",
+    "sample_indices": [
+      5,
+      109,
+      370,
+      452,
+      1118,
+      1355,
+      1498,
+      1516,
+      1600,
+      1913,
+      2094,
+      2278,
+      2340,
+      2541,
+      2653,
+      3623,
+      3692,
+      4267,
+      4341,
+      4423,
+      4670,
+      4747,
+      5043,
+      5260,
+      5336,
+      5582,
+      5706,
+      6414,
+      6581,
+      6888
+    ],
+    "summary": {
+      "center_8x8": {
+        "n": 30,
+        "area_px": 64,
+        "area_fraction": 0.08163265306122448,
+        "mean_orig_conf": 0.971621165672938,
+        "mean_occluded_prob_true": 0.9470889573295911,
+        "mean_prob_drop_of_predicted_class": 0.024532208840052288,
+        "flip_rate": 0.03333333333333333,
+        "n_flip": 1
+      },
+      "border_4px": {
+        "n": 30,
+        "area_px": 384,
+        "area_fraction": 0.4897959183673469,
+        "mean_orig_conf": 0.971621165672938,
+        "mean_occluded_prob_true": 0.5102827763234018,
+        "mean_prob_drop_of_predicted_class": 0.4613383909066518,
+        "flip_rate": 0.4666666666666667,
+        "n_flip": 14
+      },
+      "corners_4x4x4": {
+        "n": 30,
+        "area_px": 64,
+        "area_fraction": 0.08163265306122448,
+        "mean_orig_conf": 0.971621165672938,
+        "mean_occluded_prob_true": 0.9395223438739777,
+        "mean_prob_drop_of_predicted_class": 0.03209882179896037,
+        "flip_rate": 0.0,
+        "n_flip": 0
+      },
+      "corners_8x8x4": {
+        "n": 30,
+        "area_px": 256,
+        "area_fraction": 0.32653061224489793,
+        "mean_orig_conf": 0.971621165672938,
+        "mean_occluded_prob_true": 0.8106544116117826,
+        "mean_prob_drop_of_predicted_class": 0.16096675594647725,
+        "flip_rate": 0.13333333333333333,
+        "n_flip": 4
+      }
+    },
+    "spatial_scan": {
+      "patch_size": 8,
+      "stride": 5,
+      "positions": 25,
+      "n_flip_min": 0,
+      "n_flip_max": 3,
+      "rows": [
+        {
+          "row": 0,
+          "col": 0,
+          "n": 30,
+          "n_flip": 1,
+          "flip_rate": 0.03333333333333333,
+          "mean_prob_drop_of_predicted_class": 0.009166471163431804
+        },
+        {
+          "row": 0,
+          "col": 5,
+          "n": 30,
+          "n_flip": 0,
+          "flip_rate": 0.0,
+          "mean_prob_drop_of_predicted_class": 0.007038303216298421
+        },
+        {
+          "row": 0,
+          "col": 10,
+          "n": 30,
+          "n_flip": 0,
+          "flip_rate": 0.0,
+          "mean_prob_drop_of_predicted_class": 0.01371777852376302
+        },
+        {
+          "row": 0,
+          "col": 15,
+          "n": 30,
+          "n_flip": 0,
+          "flip_rate": 0.0,
+          "mean_prob_drop_of_predicted_class": 0.030396795272827147
+        },
+        {
+          "row": 0,
+          "col": 20,
+          "n": 30,
+          "n_flip": 0,
+          "flip_rate": 0.0,
+          "mean_prob_drop_of_predicted_class": 0.00995671550432841
+        },
+        {
+          "row": 5,
+          "col": 0,
+          "n": 30,
+          "n_flip": 1,
+          "flip_rate": 0.03333333333333333,
+          "mean_prob_drop_of_predicted_class": 0.04143190582593282
+        },
+        {
+          "row": 5,
+          "col": 5,
+          "n": 30,
+          "n_flip": 1,
+          "flip_rate": 0.03333333333333333,
+          "mean_prob_drop_of_predicted_class": 0.0677574763695399
+        },
+        {
+          "row": 5,
+          "col": 10,
+          "n": 30,
+          "n_flip": 1,
+          "flip_rate": 0.03333333333333333,
+          "mean_prob_drop_of_predicted_class": 0.04256192445755005
+        },
+        {
+          "row": 5,
+          "col": 15,
+          "n": 30,
+          "n_flip": 0,
+          "flip_rate": 0.0,
+          "mean_prob_drop_of_predicted_class": 0.04539008935292562
+        },
+        {
+          "row": 5,
+          "col": 20,
+          "n": 30,
+          "n_flip": 0,
+          "flip_rate": 0.0,
+          "mean_prob_drop_of_predicted_class": 0.00586007038752238
+        },
+        {
+          "row": 10,
+          "col": 0,
+          "n": 30,
+          "n_flip": 0,
+          "flip_rate": 0.0,
+          "mean_prob_drop_of_predicted_class": 0.0127029816309611
+        },
+        {
+          "row": 10,
+          "col": 5,
+          "n": 30,
+          "n_flip": 2,
+          "flip_rate": 0.06666666666666667,
+          "mean_prob_drop_of_predicted_class": 0.07300164500872294
+        },
+        {
+          "row": 10,
+          "col": 10,
+          "n": 30,
+          "n_flip": 1,
+          "flip_rate": 0.03333333333333333,
+          "mean_prob_drop_of_predicted_class": 0.024532208840052288
+        },
+        {
+          "row": 10,
+          "col": 15,
+          "n": 30,
+          "n_flip": 0,
+          "flip_rate": 0.0,
+          "mean_prob_drop_of_predicted_class": 0.01169201930363973
+        },
+        {
+          "row": 10,
+          "col": 20,
+          "n": 30,
+          "n_flip": 0,
+          "flip_rate": 0.0,
+          "mean_prob_drop_of_predicted_class": 0.001344311237335205
+        },
+        {
+          "row": 15,
+          "col": 0,
+          "n": 30,
+          "n_flip": 2,
+          "flip_rate": 0.06666666666666667,
+          "mean_prob_drop_of_predicted_class": 0.039288588364919025
+        },
+        {
+          "row": 15,
+          "col": 5,
+          "n": 30,
+          "n_flip": 3,
+          "flip_rate": 0.1,
+          "mean_prob_drop_of_predicted_class": 0.06866663197676341
+        },
+        {
+          "row": 15,
+          "col": 10,
+          "n": 30,
+          "n_flip": 0,
+          "flip_rate": 0.0,
+          "mean_prob_drop_of_predicted_class": 0.01478387713432312
+        },
+        {
+          "row": 15,
+          "col": 15,
+          "n": 30,
+          "n_flip": 0,
+          "flip_rate": 0.0,
+          "mean_prob_drop_of_predicted_class": 0.016661643981933594
+        },
+        {
+          "row": 15,
+          "col": 20,
+          "n": 30,
+          "n_flip": 0,
+          "flip_rate": 0.0,
+          "mean_prob_drop_of_predicted_class": 0.0020073612531026205
+        },
+        {
+          "row": 20,
+          "col": 0,
+          "n": 30,
+          "n_flip": 1,
+          "flip_rate": 0.03333333333333333,
+          "mean_prob_drop_of_predicted_class": 0.025232046842575073
+        },
+        {
+          "row": 20,
+          "col": 5,
+          "n": 30,
+          "n_flip": 0,
+          "flip_rate": 0.0,
+          "mean_prob_drop_of_predicted_class": 0.00817847450574239
+        },
+        {
+          "row": 20,
+          "col": 10,
+          "n": 30,
+          "n_flip": 0,
+          "flip_rate": 0.0,
+          "mean_prob_drop_of_predicted_class": 0.012902726729710897
+        },
+        {
+          "row": 20,
+          "col": 15,
+          "n": 30,
+          "n_flip": 0,
+          "flip_rate": 0.0,
+          "mean_prob_drop_of_predicted_class": 0.006754895051320394
+        },
+        {
+          "row": 20,
+          "col": 20,
+          "n": 30,
+          "n_flip": 0,
+          "flip_rate": 0.0,
+          "mean_prob_drop_of_predicted_class": 0.001807256539662679
+        }
+      ],
+      "note": "same 30 correctly classified test samples; 8x8 patch slid over 25 positions"
+    },
+    "table": "outputs\\tables\\c5_occlusion.csv"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "fraction": 0.1,
+  "seed": 2412805,
+  "n_train_total": 89996,
+  "n_subset": 9000,
+  "indices_file": "outputs/tables/t5_label_indices_frac10.npy",
+  "csv_file": "outputs/tables/t5_label_indices_frac10.csv",
+  "class_counts": [
+    969,
+    959,
+    995,
+    1024,
+    803,
+    1200,
+    832,
+    919,
+    1299
+  ],
+  "sampling": "numpy.random.default_rng(2412805).choice(89996, 9000, replace=False), sorted"
+}

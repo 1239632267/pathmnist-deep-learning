@@ -1,0 +1,21 @@
+{
+  "run_name": "mlp_m5",
+  "scene": "M5",
+  "model": "mlp",
+  "dataset": "pathmnist",
+  "size": 28,
+  "seed": 2412805,
+  "label_fraction": 1.0,
+  "augment": true,
+  "batch_size": 256,
+  "epochs": 15,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "scheduler": "cosine",
+  "model_cfg": {
+    "hidden": [512, 256, 128],
+    "dropout": 0.2
+  },
+  "checkpoint": "mlp_m5_best.pt",
+  "reject_target_error": 0.05
+}

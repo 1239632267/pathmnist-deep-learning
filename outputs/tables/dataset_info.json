@@ -1,0 +1,32 @@
+{
+  "dataset": "pathmnist",
+  "zh_name": "PathMNIST（病理组织学图像）",
+  "modality": "彩色组织病理学显微镜图像（H&E 染色结肠组织 patch）",
+  "source": "MedMNIST v2 (TCGA 结肠癌病理图像, Kather et al.)",
+  "task": "multi-class",
+  "image_size": "28x28",
+  "channels": 3,
+  "n_classes": 9,
+  "n_samples": {
+    "train": 89996,
+    "val": 10004,
+    "test": 7180
+  },
+  "normalization": {
+    "dataset": "pathmnist",
+    "size": 28,
+    "channels": 3,
+    "mean": [
+      0.7405450000760238,
+      0.5329821931597174,
+      0.7058288502221269
+    ],
+    "std": [
+      0.12368221660714977,
+      0.17676253222664134,
+      0.12443067387345072
+    ],
+    "source": "training split only (89,996 images)",
+    "seed": 2412805
+  }
+}

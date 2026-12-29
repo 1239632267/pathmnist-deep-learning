@@ -1,0 +1,41 @@
+{
+  "run_name": "cnn_c5",
+  "method": "Grad-CAM",
+  "target_layer": "features[14]",
+  "normalization": "ReLU -> subtract min -> divide by max -> bilinear resize to 28x28",
+  "limitations": "热力图仅反映模型对预测类的梯度加权激活，不代表真实病灶或因果依据；低分辨率 28×28 与 7×7 特征图会放大视觉块状感。",
+  "samples": [
+    {
+      "sample_index": 870,
+      "true_label": 6,
+      "pred_label": 6,
+      "confidence": 1.0,
+      "correct": true,
+      "target_class": 6
+    },
+    {
+      "sample_index": 4460,
+      "true_label": 3,
+      "pred_label": 3,
+      "confidence": 0.9976016879081726,
+      "correct": true,
+      "target_class": 3
+    },
+    {
+      "sample_index": 5239,
+      "true_label": 7,
+      "pred_label": 5,
+      "confidence": 0.999987006187439,
+      "correct": false,
+      "target_class": 5
+    },
+    {
+      "sample_index": 6560,
+      "true_label": 0,
+      "pred_label": 5,
+      "confidence": 0.9085555672645569,
+      "correct": false,
+      "target_class": 5
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+venv/
+data/
+tmp/
+cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+.tokensaver.min.txt
+git_log.txt
+history.bundle
+*.zip
